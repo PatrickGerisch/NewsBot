@@ -3,7 +3,7 @@
   "bh_anteile": 13.379537816344122,
   "variants": {
     "baseline": {
-      "cash": 10748.554945672799,
+      "cash": 10748.061858423383,
       "pos": {
         "DELL": {
           "stk": -3.1368902717779874,
@@ -30,11 +30,11 @@
           "richtung": "SHORT"
         }
       },
-      "handelstage": 91,
-      "letzter_tag": "2026-11-30"
+      "handelstage": 92,
+      "letzter_tag": "2026-12-02"
     },
     "regime": {
-      "cash": 10713.48276230873,
+      "cash": 10712.991283993986,
       "pos": {
         "DELL": {
           "stk": -3.1266546562179767,
@@ -61,11 +61,11 @@
           "richtung": "SHORT"
         }
       },
-      "handelstage": 91,
-      "letzter_tag": "2026-11-30"
+      "handelstage": 92,
+      "letzter_tag": "2026-12-02"
     },
     "social": {
-      "cash": 11080.267825139945,
+      "cash": 11079.759507305202,
       "pos": {
         "DELL": {
           "stk": -3.2337832151736383,
@@ -92,11 +92,11 @@
           "richtung": "SHORT"
         }
       },
-      "handelstage": 91,
-      "letzter_tag": "2026-11-30"
+      "handelstage": 92,
+      "letzter_tag": "2026-12-02"
     },
     "confidence": {
-      "cash": 10464.960514092152,
+      "cash": 10464.480437821525,
       "pos": {
         "DELL": {
           "stk": -3.054117876348177,
@@ -123,11 +123,11 @@
           "richtung": "SHORT"
         }
       },
-      "handelstage": 91,
-      "letzter_tag": "2026-11-30"
+      "handelstage": 92,
+      "letzter_tag": "2026-12-02"
     },
     "all": {
-      "cash": 10743.080830146037,
+      "cash": 10742.587980867502,
       "pos": {
         "DELL": {
           "stk": -3.135376364160516,
@@ -154,14 +154,14 @@
           "richtung": "SHORT"
         }
       },
-      "handelstage": 91,
-      "letzter_tag": "2026-11-30"
+      "handelstage": 92,
+      "letzter_tag": "2026-12-02"
     }
   },
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-11-30"
+    "letzter_tag": "2026-12-02"
   }
 }
