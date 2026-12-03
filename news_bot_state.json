@@ -1,36 +1,85 @@
 {
   "start": "2026-07-17",
-  "cash": 9050.452914835374,
+  "cash": 5553.396429337325,
   "pos": {
-    "DELL": {
-      "stk": -1.654425995339466,
-      "einstieg": 278.28080342102055,
-      "tag": 91,
-      "richtung": "SHORT",
-      "einstieg_ts": "2026-11-20 15:53 ET"
+    "COHR": {
+      "stk": 0.5095073163393956,
+      "einstieg": 272.7963336639404,
+      "tag": 98,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-03 10:32 ET"
     },
-    "SNDK": {
-      "stk": -5.822224866020617,
-      "einstieg": 79.07544036483765,
-      "tag": 91,
-      "richtung": "SHORT",
-      "einstieg_ts": "2026-11-20 15:53 ET"
+    "STX": {
+      "stk": 0.23878422108612168,
+      "einstieg": 582.0808730163574,
+      "tag": 98,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-03 10:32 ET"
     },
-    "COIN": {
-      "stk": -4.476001277290844,
-      "einstieg": 102.85854866027833,
-      "tag": 91,
-      "richtung": "SHORT",
-      "einstieg_ts": "2026-11-20 15:53 ET"
+    "WDC": {
+      "stk": 0.4184342545920547,
+      "einstieg": 332.1710073852539,
+      "tag": 98,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-03 10:32 ET"
+    },
+    "LITE": {
+      "stk": 0.22301962810223666,
+      "einstieg": 623.2264355163574,
+      "tag": 98,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-03 10:32 ET"
+    },
+    "MU": {
+      "stk": 0.18357870568732074,
+      "einstieg": 757.123367614746,
+      "tag": 98,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-03 10:32 ET"
+    },
+    "MRVL": {
+      "stk": 0.8558015472922547,
+      "einstieg": 162.4111668319702,
+      "tag": 98,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-03 10:32 ET"
+    },
+    "GLW": {
+      "stk": 1.148877512757432,
+      "einstieg": 120.98045816802978,
+      "tag": 98,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-03 10:32 ET"
+    },
+    "GEV": {
+      "stk": 0.43342270241582354,
+      "einstieg": 855.1573454589843,
+      "tag": 98,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-03 10:32 ET"
+    },
+    "ENR.DE": {
+      "stk": 2.8082124250498803,
+      "einstieg": 131.98595816802978,
+      "tag": 98,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-03 10:32 ET"
+    },
+    "KLAC": {
+      "stk": 0.9060344686621827,
+      "einstieg": 153.4066668319702,
+      "tag": 98,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-03 10:32 ET"
     }
   },
   "bh_anteile": 13.32054612938296,
-  "handelstage": 97,
-  "letzter_tag": "2026-12-02",
+  "handelstage": 98,
+  "letzter_tag": "2026-12-03",
   "regime_mem": {
-    "conf_sign": 1,
+    "conf_sign": -1,
     "pend_sign": -1,
-    "pend_days": 2,
-    "letzter_tag": "2026-11-20"
+    "pend_days": 0,
+    "letzter_tag": "2026-12-03"
   }
 }
