@@ -60,8 +60,8 @@
           "richtung": "LONG"
         }
       },
-      "handelstage": 94,
-      "letzter_tag": "2026-12-04"
+      "handelstage": 95,
+      "letzter_tag": "2026-12-07"
     },
     "regime": {
       "cash": 4824.625643250523,
@@ -121,8 +121,8 @@
           "richtung": "LONG"
         }
       },
-      "handelstage": 94,
-      "letzter_tag": "2026-12-04"
+      "handelstage": 95,
+      "letzter_tag": "2026-12-07"
     },
     "social": {
       "cash": 3222.517259136758,
@@ -182,8 +182,8 @@
           "richtung": "LONG"
         }
       },
-      "handelstage": 94,
-      "letzter_tag": "2026-12-04"
+      "handelstage": 95,
+      "letzter_tag": "2026-12-07"
     },
     "confidence": {
       "cash": 3032.730190648428,
@@ -243,8 +243,8 @@
           "richtung": "LONG"
         }
       },
-      "handelstage": 94,
-      "letzter_tag": "2026-12-04"
+      "handelstage": 95,
+      "letzter_tag": "2026-12-07"
     },
     "all": {
       "cash": 4832.281911135318,
@@ -304,14 +304,14 @@
           "richtung": "LONG"
         }
       },
-      "handelstage": 94,
-      "letzter_tag": "2026-12-04"
+      "handelstage": 95,
+      "letzter_tag": "2026-12-07"
     }
   },
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-04"
+    "letzter_tag": "2026-12-07"
   }
 }
