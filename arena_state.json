@@ -3,315 +3,189 @@
   "bh_anteile": 13.379537816344122,
   "variants": {
     "baseline": {
-      "cash": 3126.096503921027,
+      "cash": 7018.196833748779,
       "pos": {
-        "COHR": {
-          "stk": 1.029320431519273,
-          "einstieg": 273.22654133605954,
-          "tag": 93,
+        "PFG": {
+          "stk": -8.338447211669235,
+          "einstieg": 95.34230438995363,
+          "tag": 101,
+          "richtung": "SHORT"
+        },
+        "AVGO": {
+          "stk": 1.7221466829475833,
+          "einstieg": 385.0824596557617,
+          "tag": 101,
           "richtung": "LONG"
         },
-        "LITE": {
-          "stk": 0.4509386983489084,
-          "einstieg": 623.6716042785645,
-          "tag": 93,
+        "JBL": {
+          "stk": 2.1900385052742113,
+          "einstieg": 302.8113336639404,
+          "tag": 101,
           "richtung": "LONG"
         },
-        "STX": {
-          "stk": 0.4837244582951967,
-          "einstieg": 581.4005403442383,
-          "tag": 93,
+        "BLDR": {
+          "stk": -16.92890207724087,
+          "einstieg": 46.96150811004639,
+          "tag": 101,
+          "richtung": "SHORT"
+        },
+        "FLEX": {
+          "stk": 7.715032939104112,
+          "einstieg": 85.9579584159851,
+          "tag": 101,
           "richtung": "LONG"
         },
-        "MU": {
-          "stk": 0.37201842503519766,
-          "einstieg": 755.9777755737305,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "WDC": {
-          "stk": 0.8476098861600071,
-          "einstieg": 331.8008272705078,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "MRVL": {
-          "stk": 1.733722653330479,
-          "einstieg": 162.21606200408934,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "GLW": {
-          "stk": 2.3212941082662644,
-          "einstieg": 121.15554872131347,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "GEV": {
-          "stk": 0.8520888273755726,
-          "einstieg": 855.7026619262695,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "ENR.DE": {
-          "stk": 5.5243352240141945,
-          "einstieg": 131.98595816802978,
-          "tag": 93,
-          "richtung": "LONG"
+        "PRU": {
+          "stk": -7.424756134709235,
+          "einstieg": 107.07513590621949,
+          "tag": 101,
+          "richtung": "SHORT"
         }
       },
-      "handelstage": 100,
-      "letzter_tag": "2026-12-16"
+      "handelstage": 101,
+      "letzter_tag": "2026-12-17"
     },
     "regime": {
-      "cash": 4824.625643250523,
+      "cash": 7944.66369883364,
       "pos": {
-        "COHR": {
-          "stk": 0.512980901035589,
-          "einstieg": 273.22654133605954,
-          "tag": 93,
+        "PFG": {
+          "stk": -8.265078758693218,
+          "einstieg": 95.34230438995363,
+          "tag": 101,
+          "richtung": "SHORT"
+        },
+        "AVGO": {
+          "stk": 0.8534969165880633,
+          "einstieg": 385.0824596557617,
+          "tag": 101,
           "richtung": "LONG"
         },
-        "LITE": {
-          "stk": 0.22473365213338561,
-          "einstieg": 623.6716042785645,
-          "tag": 93,
+        "JBL": {
+          "stk": 1.0853843809990735,
+          "einstieg": 302.8113336639404,
+          "tag": 101,
           "richtung": "LONG"
         },
-        "STX": {
-          "stk": 0.24107304282590256,
-          "einstieg": 581.4005403442383,
-          "tag": 93,
+        "BLDR": {
+          "stk": -16.77994780260668,
+          "einstieg": 46.96150811004639,
+          "tag": 101,
+          "richtung": "SHORT"
+        },
+        "FLEX": {
+          "stk": 3.823574896437043,
+          "einstieg": 85.9579584159851,
+          "tag": 101,
           "richtung": "LONG"
         },
-        "MU": {
-          "stk": 0.18540227224939054,
-          "einstieg": 755.9777755737305,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "WDC": {
-          "stk": 0.42242208530463055,
-          "einstieg": 331.8008272705078,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "MRVL": {
-          "stk": 0.8640327944706,
-          "einstieg": 162.21606200408934,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "GLW": {
-          "stk": 1.1568599114169398,
-          "einstieg": 121.15554872131347,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "GEV": {
-          "stk": 0.42465424861363527,
-          "einstieg": 855.7026619262695,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "ENR.DE": {
-          "stk": 2.753154774800934,
-          "einstieg": 131.98595816802978,
-          "tag": 93,
-          "richtung": "LONG"
+        "PRU": {
+          "stk": -7.359427080330204,
+          "einstieg": 107.07513590621949,
+          "tag": 101,
+          "richtung": "SHORT"
         }
       },
-      "handelstage": 100,
-      "letzter_tag": "2026-12-16"
+      "handelstage": 101,
+      "letzter_tag": "2026-12-17"
     },
     "social": {
-      "cash": 3222.517259136758,
+      "cash": 7646.683900511691,
       "pos": {
-        "COHR": {
-          "stk": 1.0610686659216502,
-          "einstieg": 273.22654133605954,
-          "tag": 93,
+        "PFG": {
+          "stk": -8.59563703126963,
+          "einstieg": 95.34230438995363,
+          "tag": 101,
+          "richtung": "SHORT"
+        },
+        "AVGO": {
+          "stk": 2.130317181430101,
+          "einstieg": 385.0824596557617,
+          "tag": 101,
           "richtung": "LONG"
         },
-        "LITE": {
-          "stk": 0.46484739680459997,
-          "einstieg": 623.6716042785645,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "STX": {
-          "stk": 0.4986443967495916,
-          "einstieg": 581.4005403442383,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "MU": {
-          "stk": 0.3834929161638617,
-          "einstieg": 755.9777755737305,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "WDC": {
-          "stk": 0.873753462565909,
-          "einstieg": 331.8008272705078,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "MRVL": {
-          "stk": 1.7871973843288762,
-          "einstieg": 162.21606200408934,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "GLW": {
-          "stk": 2.392891821873598,
-          "einstieg": 121.15554872131347,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "GEV": {
-          "stk": 0.8783705517004624,
-          "einstieg": 855.7026619262695,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "ENR.DE": {
-          "stk": 5.694727148859638,
-          "einstieg": 131.98595816802978,
-          "tag": 93,
-          "richtung": "LONG"
+        "PRU": {
+          "stk": -7.653764203284695,
+          "einstieg": 107.07513590621949,
+          "tag": 101,
+          "richtung": "SHORT"
         }
       },
-      "handelstage": 100,
-      "letzter_tag": "2026-12-16"
+      "handelstage": 101,
+      "letzter_tag": "2026-12-17"
     },
     "confidence": {
-      "cash": 3032.730190648428,
+      "cash": 6830.819678601409,
       "pos": {
-        "COHR": {
-          "stk": 1.3704549367718275,
-          "einstieg": 273.22654133605954,
-          "tag": 93,
+        "PFG": {
+          "stk": -8.115832776841481,
+          "einstieg": 95.34230438995363,
+          "tag": 101,
+          "richtung": "SHORT"
+        },
+        "BLDR": {
+          "stk": -16.476945271313575,
+          "einstieg": 46.96150811004639,
+          "tag": 101,
+          "richtung": "SHORT"
+        },
+        "AVGO": {
+          "stk": 1.758661452985526,
+          "einstieg": 385.0824596557617,
+          "tag": 101,
           "richtung": "LONG"
         },
-        "ENR.DE": {
-          "stk": 5.711509145782045,
-          "einstieg": 131.98595816802978,
-          "tag": 93,
+        "JBL": {
+          "stk": 2.1744491634306566,
+          "einstieg": 302.8113336639404,
+          "tag": 101,
           "richtung": "LONG"
         },
-        "STX": {
-          "stk": 0.47907000708215014,
-          "einstieg": 581.4005403442383,
-          "tag": 93,
-          "richtung": "LONG"
+        "PRU": {
+          "stk": -7.226534829386452,
+          "einstieg": 107.07513590621949,
+          "tag": 101,
+          "richtung": "SHORT"
         },
-        "WDC": {
-          "stk": 0.8023724225981429,
-          "einstieg": 331.8008272705078,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "GEV": {
-          "stk": 0.7909783104252261,
-          "einstieg": 855.7026619262695,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "GLW": {
-          "stk": 2.1409448718668713,
-          "einstieg": 121.15554872131347,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "MRVL": {
-          "stk": 1.5723962596840118,
-          "einstieg": 162.21606200408934,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "LITE": {
-          "stk": 0.3955689148379314,
-          "einstieg": 623.6716042785645,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "MU": {
-          "stk": 0.3126548060059362,
-          "einstieg": 755.9777755737305,
-          "tag": 93,
+        "FLEX": {
+          "stk": 6.988455781960508,
+          "einstieg": 85.9579584159851,
+          "tag": 101,
           "richtung": "LONG"
         }
       },
-      "handelstage": 100,
-      "letzter_tag": "2026-12-16"
+      "handelstage": 101,
+      "letzter_tag": "2026-12-17"
     },
     "all": {
-      "cash": 4832.281911135318,
+      "cash": 7768.9506081664285,
       "pos": {
-        "COHR": {
-          "stk": 0.703425230987537,
-          "einstieg": 273.22654133605954,
-          "tag": 93,
+        "PFG": {
+          "stk": -8.286425323028347,
+          "einstieg": 95.34230438995363,
+          "tag": 101,
+          "richtung": "SHORT"
+        },
+        "AVGO": {
+          "stk": 1.0268415344940025,
+          "einstieg": 385.0824596557617,
+          "tag": 101,
           "richtung": "LONG"
         },
-        "ENR.DE": {
-          "stk": 2.9315955835971237,
-          "einstieg": 131.98595816802978,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "STX": {
-          "stk": 0.24589639640742833,
-          "einstieg": 581.4005403442383,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "WDC": {
-          "stk": 0.4118406169805341,
-          "einstieg": 331.8008272705078,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "GEV": {
-          "stk": 0.40599226270628747,
-          "einstieg": 855.7026619262695,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "GLW": {
-          "stk": 1.0989012484948826,
-          "einstieg": 121.15554872131347,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "MRVL": {
-          "stk": 0.8070773963407728,
-          "einstieg": 162.21606200408934,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "LITE": {
-          "stk": 0.2030370702642729,
-          "einstieg": 623.6716042785645,
-          "tag": 93,
-          "richtung": "LONG"
-        },
-        "MU": {
-          "stk": 0.1604790301621615,
-          "einstieg": 755.9777755737305,
-          "tag": 93,
-          "richtung": "LONG"
+        "PRU": {
+          "stk": -7.378434580225439,
+          "einstieg": 107.07513590621949,
+          "tag": 101,
+          "richtung": "SHORT"
         }
       },
-      "handelstage": 100,
-      "letzter_tag": "2026-12-16"
+      "handelstage": 101,
+      "letzter_tag": "2026-12-17"
     }
   },
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-16"
+    "letzter_tag": "2026-12-17"
   }
 }

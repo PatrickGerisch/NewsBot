@@ -1,85 +1,36 @@
 {
   "start": "2026-07-17",
-  "cash": 5553.396429337325,
+  "cash": 8774.694800327372,
   "pos": {
-    "COHR": {
-      "stk": 0.5095073163393956,
-      "einstieg": 272.7963336639404,
-      "tag": 98,
+    "AVGO": {
+      "stk": 1.1598058586409714,
+      "einstieg": 385.0674375,
+      "tag": 106,
       "richtung": "LONG",
-      "einstieg_ts": "2026-12-03 10:32 ET"
+      "einstieg_ts": "2026-12-17 13:10 ET"
     },
-    "STX": {
-      "stk": 0.23878422108612168,
-      "einstieg": 582.0808730163574,
-      "tag": 98,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-03 10:32 ET"
+    "PFG": {
+      "stk": -9.350235947850509,
+      "einstieg": 95.43226335525513,
+      "tag": 106,
+      "richtung": "SHORT",
+      "einstieg_ts": "2026-12-17 13:10 ET"
     },
-    "WDC": {
-      "stk": 0.4184342545920547,
-      "einstieg": 332.1710073852539,
-      "tag": 98,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-03 10:32 ET"
-    },
-    "LITE": {
-      "stk": 0.22301962810223666,
-      "einstieg": 623.2264355163574,
-      "tag": 98,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-03 10:32 ET"
-    },
-    "MU": {
-      "stk": 0.18357870568732074,
-      "einstieg": 757.123367614746,
-      "tag": 98,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-03 10:32 ET"
-    },
-    "MRVL": {
-      "stk": 0.8558015472922547,
-      "einstieg": 162.4111668319702,
-      "tag": 98,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-03 10:32 ET"
-    },
-    "GLW": {
-      "stk": 1.148877512757432,
-      "einstieg": 120.98045816802978,
-      "tag": 98,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-03 10:32 ET"
-    },
-    "GEV": {
-      "stk": 0.43342270241582354,
-      "einstieg": 855.1573454589843,
-      "tag": 98,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-03 10:32 ET"
-    },
-    "ENR.DE": {
-      "stk": 2.8082124250498803,
-      "einstieg": 131.98595816802978,
-      "tag": 98,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-03 10:32 ET"
-    },
-    "KLAC": {
-      "stk": 0.9060344686621827,
-      "einstieg": 153.4066668319702,
-      "tag": 98,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-03 10:32 ET"
+    "HPQ": {
+      "stk": -30.896713810191887,
+      "einstieg": 28.880552957534793,
+      "tag": 106,
+      "richtung": "SHORT",
+      "einstieg_ts": "2026-12-17 13:10 ET"
     }
   },
   "bh_anteile": 13.32054612938296,
-  "handelstage": 105,
-  "letzter_tag": "2026-12-16",
+  "handelstage": 106,
+  "letzter_tag": "2026-12-17",
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-03"
+    "letzter_tag": "2026-12-17"
   }
 }
