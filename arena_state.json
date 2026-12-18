@@ -3,189 +3,585 @@
   "bh_anteile": 13.379537816344122,
   "variants": {
     "baseline": {
-      "cash": 7018.196833748779,
+      "cash": 4994.323553864387,
       "pos": {
         "PFG": {
-          "stk": -8.338447211669235,
+          "stk": -3.4883267479814424,
           "einstieg": 95.34230438995363,
           "tag": 101,
           "richtung": "SHORT"
         },
         "AVGO": {
-          "stk": 1.7221466829475833,
+          "stk": 0.3947739534615345,
           "einstieg": 385.0824596557617,
           "tag": 101,
           "richtung": "LONG"
         },
         "JBL": {
-          "stk": 2.1900385052742113,
+          "stk": 0.48808635865779626,
           "einstieg": 302.8113336639404,
           "tag": 101,
           "richtung": "LONG"
         },
         "BLDR": {
-          "stk": -16.92890207724087,
+          "stk": -7.071372503960695,
           "einstieg": 46.96150811004639,
           "tag": 101,
           "richtung": "SHORT"
         },
         "FLEX": {
-          "stk": 7.715032939104112,
+          "stk": 1.7467223254607962,
           "einstieg": 85.9579584159851,
           "tag": 101,
           "richtung": "LONG"
         },
         "PRU": {
-          "stk": -7.424756134709235,
+          "stk": -3.1046333891548255,
           "einstieg": 107.07513590621949,
           "tag": 101,
           "richtung": "SHORT"
+        },
+        "STX": {
+          "stk": 0.25424083997207253,
+          "einstieg": 605.4425846557617,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MRVL": {
+          "stk": 0.8834920533144125,
+          "einstieg": 174.22706938934326,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MU": {
+          "stk": 0.19425424392105772,
+          "einstieg": 792.4060147705078,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "COHR": {
+          "stk": 0.5247137209118679,
+          "einstieg": 293.3565964508056,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MPWR": {
+          "stk": 0.10084080246990057,
+          "einstieg": 1526.447901123047,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "ANET": {
+          "stk": 0.6805471784865512,
+          "einstieg": 226.18304232788086,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "FFIV": {
+          "stk": 0.7197333475409428,
+          "einstieg": 463.3815688934326,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "CIEN": {
+          "stk": 0.5200139026645109,
+          "einstieg": 296.00791534423826,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "LITE": {
+          "stk": 0.2236259640845396,
+          "einstieg": 688.3289778442382,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "AMD": {
+          "stk": 0.3016426032498197,
+          "einstieg": 510.3000359344482,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "ORCL": {
+          "stk": 2.7850654918640454,
+          "einstieg": 119.74984744262694,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "CEG": {
+          "stk": 1.2157870903252408,
+          "einstieg": 274.3170826721191,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "KEYS": {
+          "stk": 0.4616000937884722,
+          "einstieg": 333.4666377868652,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "LEN": {
+          "stk": -5.2289332630695515,
+          "einstieg": 63.718125,
+          "tag": 102,
+          "richtung": "SHORT"
         }
       },
-      "handelstage": 101,
-      "letzter_tag": "2026-12-17"
+      "handelstage": 102,
+      "letzter_tag": "2026-12-18"
     },
     "regime": {
-      "cash": 7944.66369883364,
+      "cash": 6416.541954695053,
       "pos": {
         "PFG": {
-          "stk": -8.265078758693218,
+          "stk": -3.445434881890124,
           "einstieg": 95.34230438995363,
           "tag": 101,
           "richtung": "SHORT"
         },
         "AVGO": {
-          "stk": 0.8534969165880633,
+          "stk": 0.19495994039335843,
           "einstieg": 385.0824596557617,
           "tag": 101,
           "richtung": "LONG"
         },
         "JBL": {
-          "stk": 1.0853843809990735,
+          "stk": 0.24104246634398876,
           "einstieg": 302.8113336639404,
           "tag": 101,
           "richtung": "LONG"
         },
         "BLDR": {
-          "stk": -16.77994780260668,
+          "stk": -6.9844241231367885,
           "einstieg": 46.96150811004639,
           "tag": 101,
           "richtung": "SHORT"
         },
         "FLEX": {
-          "stk": 3.823574896437043,
+          "stk": 0.8626224639938572,
           "einstieg": 85.9579584159851,
           "tag": 101,
           "richtung": "LONG"
         },
         "PRU": {
-          "stk": -7.359427080330204,
+          "stk": -3.0664593506513165,
           "einstieg": 107.07513590621949,
           "tag": 101,
           "richtung": "SHORT"
+        },
+        "STX": {
+          "stk": 0.12555736915237561,
+          "einstieg": 605.4425846557617,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MRVL": {
+          "stk": 0.43631439344431505,
+          "einstieg": 174.22706938934326,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MU": {
+          "stk": 0.0959328635638988,
+          "einstieg": 792.4060147705078,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "COHR": {
+          "stk": 0.2591309655957904,
+          "einstieg": 293.3565964508056,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MPWR": {
+          "stk": 0.04980044064803238,
+          "einstieg": 1526.447901123047,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "ANET": {
+          "stk": 0.3360896436789215,
+          "einstieg": 226.18304232788086,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "FFIV": {
+          "stk": 0.355441815006589,
+          "einstieg": 463.3815688934326,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "CIEN": {
+          "stk": 0.25680995055077527,
+          "einstieg": 296.00791534423826,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "LITE": {
+          "stk": 0.11043814883439926,
+          "einstieg": 688.3289778442382,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "AMD": {
+          "stk": 0.14896682882451714,
+          "einstieg": 510.3000359344482,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "ORCL": {
+          "stk": 1.3754104026478524,
+          "einstieg": 119.74984744262694,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "CEG": {
+          "stk": 0.6004189906209682,
+          "einstieg": 274.3170826721191,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "KEYS": {
+          "stk": 0.22796216918940648,
+          "einstieg": 333.4666377868652,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "LEN": {
+          "stk": -5.164639198458259,
+          "einstieg": 63.718125,
+          "tag": 102,
+          "richtung": "SHORT"
         }
       },
-      "handelstage": 101,
-      "letzter_tag": "2026-12-17"
+      "handelstage": 102,
+      "letzter_tag": "2026-12-18"
     },
     "social": {
-      "cash": 7646.683900511691,
+      "cash": 5234.471387313741,
       "pos": {
         "PFG": {
-          "stk": -8.59563703126963,
+          "stk": -4.767358682351314,
           "einstieg": 95.34230438995363,
           "tag": 101,
           "richtung": "SHORT"
         },
         "AVGO": {
-          "stk": 2.130317181430101,
+          "stk": 0.5260339530400371,
           "einstieg": 385.0824596557617,
           "tag": 101,
           "richtung": "LONG"
         },
         "PRU": {
-          "stk": -7.653764203284695,
+          "stk": -4.2429800912055455,
           "einstieg": 107.07513590621949,
           "tag": 101,
           "richtung": "SHORT"
+        },
+        "JBL": {
+          "stk": 0.6503721798725375,
+          "einstieg": 315.37089399719235,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "STX": {
+          "stk": 0.33877441229860644,
+          "einstieg": 605.4425846557617,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MRVL": {
+          "stk": 1.1772479243104952,
+          "einstieg": 174.22706938934326,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MU": {
+          "stk": 0.25884262861975793,
+          "einstieg": 792.4060147705078,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "COHR": {
+          "stk": 0.6991779229743708,
+          "einstieg": 293.3565964508056,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MPWR": {
+          "stk": 0.1343697715764825,
+          "einstieg": 1526.447901123047,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "ANET": {
+          "stk": 0.9068250815194818,
+          "einstieg": 226.18304232788086,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "FFIV": {
+          "stk": 0.9836311995034885,
+          "einstieg": 463.3815688934326,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "CIEN": {
+          "stk": 0.6929154430170456,
+          "einstieg": 296.00791534423826,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "ORCL": {
+          "stk": 3.8062392409880195,
+          "einstieg": 119.74984744262694,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "KEYS": {
+          "stk": 0.6150793889264562,
+          "einstieg": 333.4666377868652,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "LEN": {
+          "stk": -7.1461770046499185,
+          "einstieg": 63.718125,
+          "tag": 102,
+          "richtung": "SHORT"
         }
       },
-      "handelstage": 101,
-      "letzter_tag": "2026-12-17"
+      "handelstage": 102,
+      "letzter_tag": "2026-12-18"
     },
     "confidence": {
-      "cash": 6830.819678601409,
+      "cash": 4763.950094519215,
       "pos": {
         "PFG": {
-          "stk": -8.115832776841481,
+          "stk": -3.4280566021348924,
           "einstieg": 95.34230438995363,
           "tag": 101,
           "richtung": "SHORT"
         },
         "BLDR": {
-          "stk": -16.476945271313575,
+          "stk": -5.9433463455692594,
           "einstieg": 46.96150811004639,
           "tag": 101,
           "richtung": "SHORT"
         },
         "AVGO": {
-          "stk": 1.758661452985526,
+          "stk": 0.37838825467163256,
           "einstieg": 385.0824596557617,
           "tag": 101,
           "richtung": "LONG"
         },
         "JBL": {
-          "stk": 2.1744491634306566,
+          "stk": 0.5302359055653451,
           "einstieg": 302.8113336639404,
           "tag": 101,
           "richtung": "LONG"
         },
         "PRU": {
-          "stk": -7.226534829386452,
+          "stk": -2.492394870655586,
           "einstieg": 107.07513590621949,
           "tag": 101,
           "richtung": "SHORT"
         },
         "FLEX": {
-          "stk": 6.988455781960508,
+          "stk": 1.4743363562223608,
           "einstieg": 85.9579584159851,
           "tag": 101,
           "richtung": "LONG"
+        },
+        "FFIV": {
+          "stk": 0.9168326582886056,
+          "einstieg": 463.3815688934326,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "COHR": {
+          "stk": 0.6159074172191187,
+          "einstieg": 293.3565964508056,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MRVL": {
+          "stk": 0.9830211554462222,
+          "einstieg": 174.22706938934326,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MU": {
+          "stk": 0.2101546531967229,
+          "einstieg": 792.4060147705078,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "STX": {
+          "stk": 0.2659982329463427,
+          "einstieg": 605.4425846557617,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MPWR": {
+          "stk": 0.10333696644020864,
+          "einstieg": 1526.447901123047,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "ANET": {
+          "stk": 0.6771079224548873,
+          "einstieg": 226.18304232788086,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "LITE": {
+          "stk": 0.2183768752152283,
+          "einstieg": 688.3289778442382,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "KEYS": {
+          "stk": 0.3895250299610269,
+          "einstieg": 333.4666377868652,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "LEN": {
+          "stk": -4.576163114442923,
+          "einstieg": 63.718125,
+          "tag": 102,
+          "richtung": "SHORT"
+        },
+        "CIEN": {
+          "stk": 0.41781161838091185,
+          "einstieg": 296.00791534423826,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "ORCL": {
+          "stk": 2.1826338279270248,
+          "einstieg": 119.74984744262694,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "CEG": {
+          "stk": 0.9250674881765408,
+          "einstieg": 274.3170826721191,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "AMD": {
+          "stk": 0.21282003476174527,
+          "einstieg": 510.3000359344482,
+          "tag": 102,
+          "richtung": "LONG"
         }
       },
-      "handelstage": 101,
-      "letzter_tag": "2026-12-17"
+      "handelstage": 102,
+      "letzter_tag": "2026-12-18"
     },
     "all": {
-      "cash": 7768.9506081664285,
+      "cash": 6299.439783783071,
       "pos": {
         "PFG": {
-          "stk": -8.286425323028347,
+          "stk": -4.443568037397215,
           "einstieg": 95.34230438995363,
           "tag": 101,
           "richtung": "SHORT"
         },
         "AVGO": {
-          "stk": 1.0268415344940025,
+          "stk": 0.23989374380659736,
           "einstieg": 385.0824596557617,
           "tag": 101,
           "richtung": "LONG"
         },
         "PRU": {
-          "stk": -7.378434580225439,
+          "stk": -3.230730256005886,
           "einstieg": 107.07513590621949,
           "tag": 101,
           "richtung": "SHORT"
+        },
+        "FFIV": {
+          "stk": 0.5942154358647403,
+          "einstieg": 463.3815688934326,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "COHR": {
+          "stk": 0.3904781248645433,
+          "einstieg": 293.3565964508056,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MRVL": {
+          "stk": 0.6232239566360954,
+          "einstieg": 174.22706938934326,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "JBL": {
+          "stk": 0.33616338487339464,
+          "einstieg": 315.37089399719235,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MU": {
+          "stk": 0.13323560102965984,
+          "einstieg": 792.4060147705078,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "STX": {
+          "stk": 0.16863977980186878,
+          "einstieg": 605.4425846557617,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "MPWR": {
+          "stk": 0.06551443245634346,
+          "einstieg": 1526.447901123047,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "ANET": {
+          "stk": 0.4292785319665148,
+          "einstieg": 226.18304232788086,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "KEYS": {
+          "stk": 0.24695432955449295,
+          "einstieg": 333.4666377868652,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "LEN": {
+          "stk": -5.9317842466752,
+          "einstieg": 63.718125,
+          "tag": 102,
+          "richtung": "SHORT"
+        },
+        "CIEN": {
+          "stk": 0.26488769696689135,
+          "einstieg": 296.00791534423826,
+          "tag": 102,
+          "richtung": "LONG"
+        },
+        "ORCL": {
+          "stk": 1.4146035262484304,
+          "einstieg": 119.74984744262694,
+          "tag": 102,
+          "richtung": "LONG"
         }
       },
-      "handelstage": 101,
-      "letzter_tag": "2026-12-17"
+      "handelstage": 102,
+      "letzter_tag": "2026-12-18"
     }
   },
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-17"
+    "letzter_tag": "2026-12-18"
   }
 }
