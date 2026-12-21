@@ -1,6 +1,6 @@
 {
   "start": "2026-07-17",
-  "cash": 6356.185531479687,
+  "cash": 6356.100851641631,
   "pos": {
     "AVGO": {
       "stk": 0.2593244225233539,
@@ -109,8 +109,8 @@
     }
   },
   "bh_anteile": 13.32054612938296,
-  "handelstage": 107,
-  "letzter_tag": "2026-12-18",
+  "handelstage": 108,
+  "letzter_tag": "2026-12-21",
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
