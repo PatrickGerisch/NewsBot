@@ -1,120 +1,64 @@
 {
   "start": "2026-07-17",
-  "cash": 6356.100851641631,
+  "cash": 5331.30305272255,
   "pos": {
     "AVGO": {
-      "stk": 0.2593244225233539,
-      "einstieg": 385.0674375,
+      "stk": 0.5653110614287989,
+      "einstieg": 386.6460367964994,
       "tag": 106,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-17 13:10 ET"
-    },
-    "PFG": {
-      "stk": -5.1733239250114975,
-      "einstieg": 95.43226335525513,
-      "tag": 106,
-      "richtung": "SHORT",
-      "einstieg_ts": "2026-12-17 13:10 ET"
-    },
-    "HPQ": {
-      "stk": -6.808330797091455,
-      "einstieg": 28.880552957534793,
-      "tag": 106,
-      "richtung": "SHORT",
-      "einstieg_ts": "2026-12-17 13:10 ET"
-    },
-    "JBL": {
-      "stk": 0.32039138282235186,
-      "einstieg": 315.77075202941893,
-      "tag": 107,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
-    },
-    "STX": {
-      "stk": 0.16714824364918746,
-      "einstieg": 605.2724556884765,
-      "tag": 107,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
-    },
-    "MRVL": {
-      "stk": 0.5804469557802879,
-      "einstieg": 174.2971117172241,
-      "tag": 107,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
-    },
-    "COHR": {
-      "stk": 0.3446771812987737,
-      "einstieg": 293.5216875,
-      "tag": 107,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
     },
     "MPWR": {
-      "stk": 0.06627885791218456,
-      "einstieg": 1526.432878967285,
+      "stk": 0.15479947419033416,
+      "einstieg": 1463.7835639685811,
       "tag": 107,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-18 12:57 ET"
     },
     "MU": {
-      "stk": 0.12764895192323414,
-      "einstieg": 792.5660679016113,
+      "stk": 0.2849740348331713,
+      "einstieg": 779.9174067397279,
       "tag": 107,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-18 12:57 ET"
     },
     "ANET": {
-      "stk": 0.4472936028108619,
-      "einstieg": 226.18304232788086,
+      "stk": 0.9727418898168838,
+      "einstieg": 225.80202941032695,
       "tag": 107,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-18 12:57 ET"
     },
     "FFIV": {
-      "stk": 0.5338806800052597,
-      "einstieg": 463.22148522949215,
+      "stk": 0.9907890571480595,
+      "einstieg": 453.7769002011543,
       "tag": 107,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-18 12:57 ET"
     },
-    "VRT": {
-      "stk": 1.2979490004890561,
-      "einstieg": 190.53522244262695,
-      "tag": 107,
+    "VST": {
+      "stk": 2.968979783528201,
+      "einstieg": 147.74879475402832,
+      "tag": 109,
       "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
+      "einstieg_ts": "2026-12-22 14:46 ET"
     },
-    "CIEN": {
-      "stk": 0.3416955375259613,
-      "einstieg": 296.08296505737303,
-      "tag": 107,
+    "DELL": {
+      "stk": 0.634827984051684,
+      "einstieg": 345.49767471313476,
+      "tag": 109,
       "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
-    },
-    "ORCL": {
-      "stk": 2.0650076618534663,
-      "einstieg": 119.75984694671631,
-      "tag": 107,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
-    },
-    "KEYS": {
-      "stk": 0.3031346967262424,
-      "einstieg": 333.7467765655517,
-      "tag": 107,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
+      "einstieg_ts": "2026-12-22 14:46 ET"
     }
   },
   "bh_anteile": 13.32054612938296,
-  "handelstage": 108,
-  "letzter_tag": "2026-12-21",
+  "handelstage": 109,
+  "letzter_tag": "2026-12-22",
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-18"
+    "letzter_tag": "2026-12-22"
   }
 }
