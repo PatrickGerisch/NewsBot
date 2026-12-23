@@ -1,31 +1,10 @@
 {
   "start": "2026-07-17",
-  "cash": 5331.30305272255,
+  "cash": 3715.0964659782976,
   "pos": {
-    "AVGO": {
-      "stk": 0.5653110614287989,
-      "einstieg": 386.6460367964994,
-      "tag": 106,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-17 13:10 ET"
-    },
-    "MPWR": {
-      "stk": 0.15479947419033416,
-      "einstieg": 1463.7835639685811,
-      "tag": 107,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
-    },
     "MU": {
-      "stk": 0.2849740348331713,
-      "einstieg": 779.9174067397279,
-      "tag": 107,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
-    },
-    "ANET": {
-      "stk": 0.9727418898168838,
-      "einstieg": 225.80202941032695,
+      "stk": 0.4764682083800031,
+      "einstieg": 775.664095830805,
       "tag": 107,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-18 12:57 ET"
@@ -45,20 +24,55 @@
       "einstieg_ts": "2026-12-22 14:46 ET"
     },
     "DELL": {
-      "stk": 0.634827984051684,
-      "einstieg": 345.49767471313476,
+      "stk": 1.0245388722029767,
+      "einstieg": 350.17103771116007,
       "tag": 109,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-22 14:46 ET"
+    },
+    "PLTR": {
+      "stk": 1.9624569967331775,
+      "einstieg": 207.54222633361815,
+      "tag": 110,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-23 14:25 ET"
+    },
+    "MRNA": {
+      "stk": 1.6253335019397248,
+      "einstieg": 250.59022883605957,
+      "tag": 110,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-23 14:25 ET"
+    },
+    "JBL": {
+      "stk": 1.2208808316024347,
+      "einstieg": 300.2450487213135,
+      "tag": 110,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-23 14:25 ET"
+    },
+    "APP": {
+      "stk": 0.8222858753430063,
+      "einstieg": 495.3176339263916,
+      "tag": 110,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-23 14:25 ET"
+    },
+    "GEV": {
+      "stk": 0.5026391529984716,
+      "einstieg": 810.30833303833,
+      "tag": 110,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-23 14:25 ET"
     }
   },
   "bh_anteile": 13.32054612938296,
-  "handelstage": 109,
-  "letzter_tag": "2026-12-22",
+  "handelstage": 110,
+  "letzter_tag": "2026-12-23",
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-22"
+    "letzter_tag": "2026-12-23"
   }
 }
