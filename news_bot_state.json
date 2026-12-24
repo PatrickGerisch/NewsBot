@@ -1,78 +1,127 @@
 {
   "start": "2026-07-17",
-  "cash": 3715.0964659782976,
+  "cash": 3718.3605805643856,
   "pos": {
-    "MU": {
-      "stk": 0.4764682083800031,
-      "einstieg": 775.664095830805,
-      "tag": 107,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-18 12:57 ET"
-    },
     "FFIV": {
-      "stk": 0.9907890571480595,
+      "stk": 0.5107576528757622,
       "einstieg": 453.7769002011543,
       "tag": 107,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-18 12:57 ET"
     },
     "VST": {
-      "stk": 2.968979783528201,
+      "stk": 1.5433882847501756,
       "einstieg": 147.74879475402832,
       "tag": 109,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-22 14:46 ET"
     },
-    "DELL": {
-      "stk": 1.0245388722029767,
-      "einstieg": 350.17103771116007,
-      "tag": 109,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-22 14:46 ET"
-    },
     "PLTR": {
-      "stk": 1.9624569967331775,
+      "stk": 1.1039668302272012,
       "einstieg": 207.54222633361815,
       "tag": 110,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-23 14:25 ET"
     },
     "MRNA": {
-      "stk": 1.6253335019397248,
+      "stk": 0.9160041848867287,
       "einstieg": 250.59022883605957,
       "tag": 110,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-23 14:25 ET"
     },
     "JBL": {
-      "stk": 1.2208808316024347,
+      "stk": 0.7329737837097877,
       "einstieg": 300.2450487213135,
       "tag": 110,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-23 14:25 ET"
     },
     "APP": {
-      "stk": 0.8222858753430063,
+      "stk": 0.45414589938003597,
       "einstieg": 495.3176339263916,
       "tag": 110,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-23 14:25 ET"
     },
     "GEV": {
-      "stk": 0.5026391529984716,
+      "stk": 0.28176190680445445,
       "einstieg": 810.30833303833,
       "tag": 110,
       "richtung": "LONG",
       "einstieg_ts": "2026-12-23 14:25 ET"
+    },
+    "HOOD": {
+      "stk": 2.998951280772854,
+      "einstieg": 76.65831274795532,
+      "tag": 111,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-24 14:21 ET"
+    },
+    "FTNT": {
+      "stk": 1.1362855008535975,
+      "einstieg": 202.32111122131346,
+      "tag": 111,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-24 14:21 ET"
+    },
+    "ANET": {
+      "stk": 0.9411573707628617,
+      "einstieg": 234.4971948852539,
+      "tag": 111,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-24 14:21 ET"
+    },
+    "COIN": {
+      "stk": 2.260053698317731,
+      "einstieg": 101.72083316802978,
+      "tag": 111,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-24 14:21 ET"
+    },
+    "NVDA": {
+      "stk": 1.5553018847003572,
+      "einstieg": 141.90091683197022,
+      "tag": 111,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-24 14:21 ET"
+    },
+    "AVGO": {
+      "stk": 0.5537554054852258,
+      "einstieg": 398.54918110656735,
+      "tag": 111,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-24 14:21 ET"
+    },
+    "F": {
+      "stk": 17.97962912134278,
+      "einstieg": 12.786389732837677,
+      "tag": 111,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-24 14:21 ET"
+    },
+    "SMCI": {
+      "stk": 7.969236514554787,
+      "einstieg": 27.69384030532837,
+      "tag": 111,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-24 14:21 ET"
+    },
+    "VLO": {
+      "stk": 0.6253018058790484,
+      "einstieg": 367.65373622131347,
+      "tag": 111,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-24 14:21 ET"
     }
   },
   "bh_anteile": 13.32054612938296,
-  "handelstage": 110,
-  "letzter_tag": "2026-12-23",
+  "handelstage": 111,
+  "letzter_tag": "2026-12-24",
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-23"
+    "letzter_tag": "2026-12-24"
   }
 }
