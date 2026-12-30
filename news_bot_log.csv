@@ -1220,3 +1220,5 @@ Datum,Asset,Mom5%,Stimmung,Score,Aktion,Schlagzeile,StockTwits,ST-Posts
 2026-12-29,COIN,4.7,-2,0,EXIT LONG,Bitcoin's 45% crash may be masking an even bigger threat to crypto,0,12
 2026-12-29,NVDA,0.4,0,0,EXIT LONG,[StockTwits] $NVDA,0,17
 2026-12-29,FFIV,-1.1,0,0,EXIT LONG (Haltedauer),[StockTwits] $FFIV,0,2
+2026-12-30,MU,-11.1,-3,-5,SHORT,Apple's memory costs are surging — why that's a warning for Micron and Samsung,-1,6
+2026-12-30,VST,-1.3,2,1,EXIT LONG (Haltedauer),[StockTwits] $VST $150 easy for a profit making nuclear company,1,2

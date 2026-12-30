@@ -1,12 +1,14 @@
 {
   "entry_dates": {
-    "CDNS": "2026-12-29"
+    "CDNS": "2026-12-29",
+    "MU": "2026-12-30",
+    "FTNT": "2026-12-30"
   },
-  "letzter_lauf": "2026-12-29 20:45 ET",
+  "letzter_lauf": "2026-12-30 15:00 ET",
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-29"
+    "letzter_tag": "2026-12-30"
   }
 }

@@ -3,123 +3,135 @@
   "bh_anteile": 13.379537816344122,
   "variants": {
     "baseline": {
-      "cash": 5739.284730749932,
+      "cash": 7264.772106677688,
       "pos": {
-        "VST": {
-          "stk": 5.3315296274446,
-          "einstieg": 147.34569056223924,
-          "tag": 104,
-          "richtung": "LONG"
-        },
-        "SMCI": {
-          "stk": 29.677468311396655,
-          "einstieg": 26.858124415398898,
-          "tag": 106,
-          "richtung": "LONG"
-        },
         "CDNS": {
           "stk": -2.826349071410459,
           "einstieg": 277.12137976074223,
           "tag": 108,
           "richtung": "SHORT"
+        },
+        "MU": {
+          "stk": -1.1192667210570661,
+          "einstieg": 696.654306213379,
+          "tag": 109,
+          "richtung": "SHORT"
+        },
+        "FTNT": {
+          "stk": 3.6607012566981547,
+          "einstieg": 213.2165556106567,
+          "tag": 109,
+          "richtung": "LONG"
         }
       },
-      "handelstage": 108,
-      "letzter_tag": "2026-12-29"
+      "handelstage": 109,
+      "letzter_tag": "2026-12-30"
     },
     "regime": {
-      "cash": 6512.846587196189,
+      "cash": 7664.208228638667,
       "pos": {
-        "VST": {
-          "stk": 2.6603011349878742,
-          "einstieg": 147.34391877090292,
-          "tag": 104,
-          "richtung": "LONG"
-        },
-        "SMCI": {
-          "stk": 14.808321091561929,
-          "einstieg": 26.855447712193275,
-          "tag": 106,
-          "richtung": "LONG"
-        },
         "CDNS": {
           "stk": -2.820556263568582,
           "einstieg": 277.12137976074223,
           "tag": 108,
           "richtung": "SHORT"
+        },
+        "MU": {
+          "stk": -1.120856398578147,
+          "einstieg": 696.654306213379,
+          "tag": 109,
+          "richtung": "SHORT"
+        },
+        "FTNT": {
+          "stk": 1.8329502475415742,
+          "einstieg": 213.2165556106567,
+          "tag": 109,
+          "richtung": "LONG"
         }
       },
-      "handelstage": 108,
-      "letzter_tag": "2026-12-29"
+      "handelstage": 109,
+      "letzter_tag": "2026-12-30"
     },
     "social": {
-      "cash": 6679.027434164767,
+      "cash": 7451.904818829365,
       "pos": {
-        "VST": {
-          "stk": 5.458650019027312,
-          "einstieg": 147.41782063887172,
-          "tag": 104,
-          "richtung": "LONG"
-        },
         "CDNS": {
           "stk": -2.8937380996656272,
           "einstieg": 277.12137976074223,
           "tag": 108,
           "richtung": "SHORT"
+        },
+        "MU": {
+          "stk": -1.1482143168676313,
+          "einstieg": 696.654306213379,
+          "tag": 109,
+          "richtung": "SHORT"
+        },
+        "FTNT": {
+          "stk": 3.7553779752751595,
+          "einstieg": 213.2165556106567,
+          "tag": 109,
+          "richtung": "LONG"
         }
       },
-      "handelstage": 108,
-      "letzter_tag": "2026-12-29"
+      "handelstage": 109,
+      "letzter_tag": "2026-12-30"
     },
     "confidence": {
-      "cash": 5580.037199917188,
+      "cash": 7063.1997406791215,
       "pos": {
-        "VST": {
-          "stk": 5.183605672464715,
-          "einstieg": 147.40365500745335,
-          "tag": 104,
-          "richtung": "LONG"
-        },
-        "SMCI": {
-          "stk": 28.85406324883938,
-          "einstieg": 26.863097112189834,
-          "tag": 106,
-          "richtung": "LONG"
-        },
         "CDNS": {
           "stk": -2.7479316636472864,
           "einstieg": 277.12137976074223,
           "tag": 108,
           "richtung": "SHORT"
-        }
-      },
-      "handelstage": 108,
-      "letzter_tag": "2026-12-29"
-    },
-    "all": {
-      "cash": 6897.198770773909,
-      "pos": {
-        "VST": {
-          "stk": 2.6576164822756754,
-          "einstieg": 147.48022423975746,
-          "tag": 104,
+        },
+        "FTNT": {
+          "stk": 3.559128810021424,
+          "einstieg": 213.2165556106567,
+          "tag": 109,
           "richtung": "LONG"
         },
+        "MU": {
+          "stk": -1.088210742606601,
+          "einstieg": 696.654306213379,
+          "tag": 109,
+          "richtung": "SHORT"
+        }
+      },
+      "handelstage": 109,
+      "letzter_tag": "2026-12-30"
+    },
+    "all": {
+      "cash": 7663.657211449306,
+      "pos": {
         "CDNS": {
           "stk": -2.8177098888017147,
           "einstieg": 277.12137976074223,
           "tag": 108,
           "richtung": "SHORT"
+        },
+        "FTNT": {
+          "stk": 1.8329066785178594,
+          "einstieg": 213.2165556106567,
+          "tag": 109,
+          "richtung": "LONG"
+        },
+        "MU": {
+          "stk": -1.1208297559460974,
+          "einstieg": 696.654306213379,
+          "tag": 109,
+          "richtung": "SHORT"
         }
       },
-      "handelstage": 108,
-      "letzter_tag": "2026-12-29"
+      "handelstage": 109,
+      "letzter_tag": "2026-12-30"
     }
   },
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-29"
+    "letzter_tag": "2026-12-30"
   }
 }

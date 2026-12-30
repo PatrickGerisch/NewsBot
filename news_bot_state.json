@@ -1,29 +1,29 @@
 {
   "start": "2026-07-17",
-  "cash": 7744.57300168077,
+  "cash": 9043.714904760123,
   "pos": {
-    "VST": {
-      "stk": 2.983228730103688,
-      "einstieg": 147.43735311445883,
-      "tag": 109,
-      "richtung": "LONG",
-      "einstieg_ts": "2026-12-22 14:46 ET"
-    },
     "CDNS": {
       "stk": -3.164048322452481,
       "einstieg": 277.1163773803711,
       "tag": 113,
       "richtung": "SHORT",
       "einstieg_ts": "2026-12-29 15:35 ET"
+    },
+    "MU": {
+      "stk": -1.256732120466891,
+      "einstieg": 697.5609571533204,
+      "tag": 114,
+      "richtung": "SHORT",
+      "einstieg_ts": "2026-12-30 15:00 ET"
     }
   },
   "bh_anteile": 13.32054612938296,
-  "handelstage": 113,
-  "letzter_tag": "2026-12-29",
+  "handelstage": 114,
+  "letzter_tag": "2026-12-30",
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-29"
+    "letzter_tag": "2026-12-30"
   }
 }
