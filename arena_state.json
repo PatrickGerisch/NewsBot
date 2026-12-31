@@ -3,7 +3,7 @@
   "bh_anteile": 13.379537816344122,
   "variants": {
     "baseline": {
-      "cash": 7264.772106677688,
+      "cash": 4360.353444992283,
       "pos": {
         "CDNS": {
           "stk": -2.826349071410459,
@@ -22,13 +22,49 @@
           "einstieg": 213.2165556106567,
           "tag": 109,
           "richtung": "LONG"
+        },
+        "AKAM": {
+          "stk": 5.922003942771713,
+          "einstieg": 122.48120816802978,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "CSCO": {
+          "stk": 5.384919301322505,
+          "einstieg": 134.6973198852539,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "UBER": {
+          "stk": -12.428796315323064,
+          "einstieg": 58.30083683013916,
+          "tag": 110,
+          "richtung": "SHORT"
+        },
+        "GNRC": {
+          "stk": 3.081249125727219,
+          "einstieg": 235.4026461639404,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "CRWD": {
+          "stk": 2.6861746358973613,
+          "einstieg": 270.0249596557617,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "PANW": {
+          "stk": 1.4060466872771806,
+          "einstieg": 515.8677903442383,
+          "tag": 110,
+          "richtung": "LONG"
         }
       },
-      "handelstage": 109,
-      "letzter_tag": "2026-12-30"
+      "handelstage": 110,
+      "letzter_tag": "2026-12-31"
     },
     "regime": {
-      "cash": 7664.208228638667,
+      "cash": 6572.512482764152,
       "pos": {
         "CDNS": {
           "stk": -2.820556263568582,
@@ -47,13 +83,49 @@
           "einstieg": 213.2165556106567,
           "tag": 109,
           "richtung": "LONG"
+        },
+        "AKAM": {
+          "stk": 2.9651291966306688,
+          "einstieg": 122.48120816802978,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "CSCO": {
+          "stk": 2.6962125652314666,
+          "einstieg": 134.6973198852539,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "UBER": {
+          "stk": -12.446120330102838,
+          "einstieg": 58.30083683013916,
+          "tag": 110,
+          "richtung": "SHORT"
+        },
+        "GNRC": {
+          "stk": 1.542771979396957,
+          "einstieg": 235.4026461639404,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "CRWD": {
+          "stk": 1.3449593950152252,
+          "einstieg": 270.0249596557617,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "PANW": {
+          "stk": 0.7040032604774161,
+          "einstieg": 515.8677903442383,
+          "tag": 110,
+          "richtung": "LONG"
         }
       },
-      "handelstage": 109,
-      "letzter_tag": "2026-12-30"
+      "handelstage": 110,
+      "letzter_tag": "2026-12-31"
     },
     "social": {
-      "cash": 7451.904818829365,
+      "cash": 4472.024206087547,
       "pos": {
         "CDNS": {
           "stk": -2.8937380996656272,
@@ -72,16 +144,52 @@
           "einstieg": 213.2165556106567,
           "tag": 109,
           "richtung": "LONG"
+        },
+        "AKAM": {
+          "stk": 6.075868530114017,
+          "einstieg": 122.48120816802978,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "CSCO": {
+          "stk": 5.524829438866555,
+          "einstieg": 134.6973198852539,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "UBER": {
+          "stk": -12.75171937223067,
+          "einstieg": 58.30083683013916,
+          "tag": 110,
+          "richtung": "SHORT"
+        },
+        "GNRC": {
+          "stk": 3.1613056623000335,
+          "einstieg": 235.4026461639404,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "CRWD": {
+          "stk": 2.755966408391229,
+          "einstieg": 270.0249596557617,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "PANW": {
+          "stk": 1.4425783740866733,
+          "einstieg": 515.8677903442383,
+          "tag": 110,
+          "richtung": "LONG"
         }
       },
-      "handelstage": 109,
-      "letzter_tag": "2026-12-30"
+      "handelstage": 110,
+      "letzter_tag": "2026-12-31"
     },
     "confidence": {
-      "cash": 7063.1997406791215,
+      "cash": 3627.286105784963,
       "pos": {
         "CDNS": {
-          "stk": -2.7479316636472864,
+          "stk": -2.3362865678612157,
           "einstieg": 277.12137976074223,
           "tag": 108,
           "richtung": "SHORT"
@@ -93,20 +201,56 @@
           "richtung": "LONG"
         },
         "MU": {
-          "stk": -1.088210742606601,
+          "stk": -0.24485276189425753,
           "einstieg": 696.654306213379,
           "tag": 109,
           "richtung": "SHORT"
+        },
+        "CSCO": {
+          "stk": 5.654345909136408,
+          "einstieg": 134.6973198852539,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "AKAM": {
+          "stk": 6.218302799723886,
+          "einstieg": 122.48120816802978,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "PANW": {
+          "stk": 1.4763961889471555,
+          "einstieg": 515.8677903442383,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "UBER": {
+          "stk": -12.880309913123453,
+          "einstieg": 58.30083683013916,
+          "tag": 110,
+          "richtung": "SHORT"
+        },
+        "CRWD": {
+          "stk": 2.4385011872556346,
+          "einstieg": 270.0249596557617,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "GNRC": {
+          "stk": 2.3538872110725926,
+          "einstieg": 235.4026461639404,
+          "tag": 110,
+          "richtung": "LONG"
         }
       },
-      "handelstage": 109,
-      "letzter_tag": "2026-12-30"
+      "handelstage": 110,
+      "letzter_tag": "2026-12-31"
     },
     "all": {
-      "cash": 7663.657211449306,
+      "cash": 5930.1668608648915,
       "pos": {
         "CDNS": {
-          "stk": -2.8177098888017147,
+          "stk": -2.406391797972744,
           "einstieg": 277.12137976074223,
           "tag": 108,
           "richtung": "SHORT"
@@ -118,20 +262,56 @@
           "richtung": "LONG"
         },
         "MU": {
-          "stk": -1.1208297559460974,
+          "stk": -0.2522000879681109,
           "einstieg": 696.654306213379,
           "tag": 109,
           "richtung": "SHORT"
+        },
+        "CSCO": {
+          "stk": 2.912008271122088,
+          "einstieg": 134.6973198852539,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "AKAM": {
+          "stk": 3.2024480773061157,
+          "einstieg": 122.48120816802978,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "PANW": {
+          "stk": 0.7603492928722992,
+          "einstieg": 515.8677903442383,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "UBER": {
+          "stk": -13.266810911241144,
+          "einstieg": 58.30083683013916,
+          "tag": 110,
+          "richtung": "SHORT"
+        },
+        "CRWD": {
+          "stk": 1.2558367918304398,
+          "einstieg": 270.0249596557617,
+          "tag": 110,
+          "richtung": "LONG"
+        },
+        "GNRC": {
+          "stk": 1.2122602928936816,
+          "einstieg": 235.4026461639404,
+          "tag": 110,
+          "richtung": "LONG"
         }
       },
-      "handelstage": 109,
-      "letzter_tag": "2026-12-30"
+      "handelstage": 110,
+      "letzter_tag": "2026-12-31"
     }
   },
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-30"
+    "letzter_tag": "2026-12-31"
   }
 }

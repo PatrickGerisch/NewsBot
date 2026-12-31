@@ -1,6 +1,6 @@
 {
   "start": "2026-07-17",
-  "cash": 9043.714904760123,
+  "cash": 7409.838615766845,
   "pos": {
     "CDNS": {
       "stk": -3.164048322452481,
@@ -15,15 +15,64 @@
       "tag": 114,
       "richtung": "SHORT",
       "einstieg_ts": "2026-12-30 15:00 ET"
+    },
+    "FTNT": {
+      "stk": 1.9058445799366843,
+      "einstieg": 213.97693011474607,
+      "tag": 115,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-31 15:21 ET"
+    },
+    "AKAM": {
+      "stk": 3.3295456387988653,
+      "einstieg": 122.48120816802978,
+      "tag": 115,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-31 15:21 ET"
+    },
+    "PANW": {
+      "stk": 0.7905683315991087,
+      "einstieg": 515.8400054626464,
+      "tag": 115,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-31 15:21 ET"
+    },
+    "CSCO": {
+      "stk": 3.027354224992033,
+      "einstieg": 134.70731938934324,
+      "tag": 115,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-31 15:21 ET"
+    },
+    "UBER": {
+      "stk": -13.974559952077579,
+      "einstieg": 58.305831584930424,
+      "tag": 115,
+      "richtung": "SHORT",
+      "einstieg_ts": "2026-12-31 15:21 ET"
+    },
+    "CRWD": {
+      "stk": 1.5100835526888094,
+      "einstieg": 270.055767288208,
+      "tag": 115,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-31 15:21 ET"
+    },
+    "GNRC": {
+      "stk": 1.7323797295238237,
+      "einstieg": 235.4026461639404,
+      "tag": 115,
+      "richtung": "LONG",
+      "einstieg_ts": "2026-12-31 15:21 ET"
     }
   },
   "bh_anteile": 13.32054612938296,
-  "handelstage": 114,
-  "letzter_tag": "2026-12-30",
+  "handelstage": 115,
+  "letzter_tag": "2026-12-31",
   "regime_mem": {
     "conf_sign": -1,
     "pend_sign": -1,
     "pend_days": 0,
-    "letzter_tag": "2026-12-30"
+    "letzter_tag": "2026-12-31"
   }
 }
